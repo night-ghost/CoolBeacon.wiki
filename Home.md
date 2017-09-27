@@ -4,3 +4,4 @@
 Сборка с подробными фотографиями - [тут](http://www.ykoctpa.ru/groups/eye-in-a-sky/forum/topic/eshhe-odin-treker-dlya-bespilotnika/?topic_page=18&num=15#post-12729)
 
 [Compile project - сборка проекта](https://github.com/night-ghost/CoolBeacon/wiki/Compile)
+[Светодиодная индикация](https://github.com/night-ghost/CoolBeacon/wiki/leds)
